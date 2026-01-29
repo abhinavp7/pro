@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: url("images/hero.jpg") center/cover no-repeat;
+    position: relative;
+    /* VERY IMPORTANT */
+}
+
+/* Center text on image */
+.hero-content {
+    position: absolute;
+    /* removes it from normal flow */
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+/* Optional styling */
+.hero-content h1 {
+    font-size: 60px;
+    color: #fff;
+}
+
+.hero-content p {
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* SERVICES */
+.services {
+    height: 300px;
+    width: 100%;
+    background: url("images/services.jpg") center/cover fixed;
+    position: relative;
+}
+
+.service-text h2 {
+    font-size: 60px;
+    color: #fff;
+}
+
+.service-text p {
+    color: #fff;
+    margin-top: 10px;
+}
+
+.services .overlay {
+    background: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTACT */
+.contact-section {
+    width: 100%;
+    min-height: 70vh;
+    background-image: url(contact.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.overlay {
+    min-height: 70vh;
+    background: rgba(0, 0, 0, 0.4);
+    /* optional dark overlay */
+}
+
+textarea {
+    resize: none;
+}
+
+
+.custom-card {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.custom-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.custom-card .card-body {
+    padding: 1.5rem;
+}
+
+.custom-card .btn {
+    border-radius: 6px;
+    padding: 6px 14px;
+}
