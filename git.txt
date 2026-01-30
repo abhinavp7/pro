@@ -3,5 +3,7 @@ git config --global user.name username
 git config --global user.email  mail id
 git status
 git add index.html style.css
-git add -A 
+git add -A / git add .           --------- add file 
 git commit -m "messages"
+git remote add origin repository link
+git push origin master
